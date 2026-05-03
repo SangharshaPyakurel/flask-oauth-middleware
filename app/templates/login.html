@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OAuth Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 60px;
+            background: #f7f7f7;
+        }
+
+        .card {
+            max-width: 420px;
+            margin: auto;
+            background: white;
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        a {
+            display: block;
+            margin: 14px 0;
+            padding: 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        .google {
+            background: #4285F4;
+        }
+
+        .github {
+            background: #24292e;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Flask OAuth Middleware</h2>
+        <p>Login using OAuth 2.0 provider</p>
+
+        <a class="google" href="/auth/login/google">Continue with Google</a>
+        <a class="github" href="/auth/login/github">Continue with GitHub</a>
+    </div>
+</body>
+</html>
